@@ -1,8 +1,8 @@
 # Mailswoop
 
-Email marketing for businesses in Nigeria and around the world.
+Email marketing for businesses around the world.
 
-Send campaigns, set up automations, collect subscribers with signup forms and landing pages, and see what works. Prices are in naira or dollars and grow with your list.
+Send campaigns, set up automations, collect subscribers with signup forms and landing pages, and see what works. Prices start in Dollars(USD) but can be priced in any local currency and grow with your list.
 
 **[trymailswoop.com](https://trymailswoop.com)** · **[Pricing](https://trymailswoop.com/pricing.html)** · **[Sign up](https://app.trymailswoop.com/#/signup)**
 
